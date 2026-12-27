@@ -12,7 +12,20 @@ This repository contains the code, frozen split, reference predictions and numer
 | 2–11.5 GHz | 1,308 | 0.729954 | 0.119399 | 8.2005° |
 | 12–18 GHz | 1,308 | 0.907313 | 0.101341 | 7.4961° |
 
-The test set has been evaluated during prior development. The 95% interval for full-band R² is 0.80324–0.83856 from 10,000 geometry-group bootstrap draws. The repository includes only the full-band study. Earlier experiments using different cohorts have separate protocols.
+The test set has been evaluated during prior development. The 95% interval for full-band R² is 0.80324–0.83856 from 10,000 geometry-group bootstrap draws. The v1.0.0 downloads cover the original full-band study. Earlier experiments using different cohorts have separate protocols.
+
+## Sensitivity to the train–test split
+
+We compared the same 47 spectral branches on the original split and one new split of the 8,808 designs. This comparison excluded the field-supervised encoders. Each split contained 6,163 training, 1,337 validation and 1,308 test designs. Rotations and reflections of a pattern stayed together. The two test sets shared 206 designs.
+
+| Split | Joint complex R², 2–18 GHz | R², 2–11.5 GHz | R², 12–18 GHz | Complex MAE | Circular phase MAE |
+|---|---:|---:|---:|---:|---:|
+| Original | 0.8188 | 0.7264 | 0.9055 | 0.1129 | 7.965° |
+| New | 0.8184 | 0.7336 | 0.8979 | 0.1127 | 8.061° |
+
+The full-band R² changed by −0.0004. R² rose by 0.0072 in the lower band and fell by 0.0076 in the upper band. In a separate two-fold check, refitting the low-frequency branches while holding the upstream models and high-frequency predictions fixed changed the released model’s full-band R² from 0.8214 to 0.8193.
+
+See [Split sensitivity experiments](PROTOCOL.md#split-sensitivity-experiments) for the training scope, split seed and paired confidence intervals.
 
 ## Setup and downloads
 
