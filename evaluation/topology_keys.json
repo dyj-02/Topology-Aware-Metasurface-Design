@@ -1,0 +1,13 @@
+[
+  "active_count",
+  "internal_edge_count",
+  "periodic_edge_count",
+  "component_count",
+  "cycle_count",
+  "periodic_rank",
+  "touches_lr",
+  "touches_bt",
+  "proper_crossing_count",
+  "minimum_clearance_mm",
+  "boundary_sensitive"
+]
