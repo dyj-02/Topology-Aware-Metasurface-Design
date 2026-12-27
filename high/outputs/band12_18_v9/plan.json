@@ -1,0 +1,23 @@
+{
+  "main": "12-18 GHz 13 contiguous frequencies, two channels. Selection on 678 grouped 5-fold. Confirm on 659. Full-band retained outside interval. No screening.",
+  "dev": "77d82233312a890a55fb351936e3e7edae91cad8589bb9298f4fb4c6047c72ce",
+  "v8": "a592649eeb282dc5cf7257f12faccd1fa4aac640c8ed4b639167ef0ac4709380",
+  "baseline": "042f24ba26b0141813a2edd67d27e57f4d65f3e8d82e2cf0fb5a3d3669808e84",
+  "train": [
+    "offset_guided_13_all_73",
+    "A_space_13_all_73",
+    "joint_space_13_all_73"
+  ],
+  "controls": [
+    "offset_guided_33_all_73",
+    "A_space_33_all_73",
+    "joint_space_33_all_73"
+  ],
+  "prior13": [
+    "A_none_13_all_73",
+    "joint_none_13_all_73",
+    "offset_axes_13_all_73"
+  ],
+  "choose": "Compare guided 13, all 13 and V8+13. Compare with V8 on 659 before historical replay. Keep V8 if confirm gain <=0.",
+  "training": "30878d68d92ca44267d3d007f889e2e20ba0435b0aa68aab0c77872c835dacc3"
+}
