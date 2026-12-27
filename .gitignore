@@ -1,0 +1,10 @@
+runs/
+__pycache__/
+*.py[cod]
+.venv/
+Release_assets/
+.DS_Store
+
+/data/
+/weights/
+*.zip

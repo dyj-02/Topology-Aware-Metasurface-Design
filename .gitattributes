@@ -1,0 +1,10 @@
+* -text
+*.md text eol=lf
+*.npz binary
+*.npy binary
+*.png binary
+*.pt binary
+
+*.py -text
+*.json -text
+*.lock -text
