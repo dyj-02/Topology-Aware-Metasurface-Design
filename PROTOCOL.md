@@ -40,3 +40,21 @@ Convert the stored coefficients using S = 10^(a/20) exp(i π φ /180). The predi
 - Complex MAE = mean(|P−S|). Magnitude MAE = mean(||P|−|S||) in linear units. Circular phase error = |((arg(P)−arg(S)+180°) mod 360°)−180°|. All 86,328 coefficients enter. No magnitude weighting or phase mask is used.
 - Intervals use 10,000 paired bootstrap resamples of 1,306 D4 groups with seed 3471. All observations within a sampled group move together. The mean is recomputed in each draw. Percentile endpoints quantify sampling variability conditional on the fitted models.
 - Field-map skill at each frequency is 1 − Σ(L−P)² / Σ(L−M)². L is the spatially centered logarithm of relative tangential intensity with 0.001 added before the logarithm. M is its training mean map. Summation runs over all 273 evaluated designs and 16 × 16 positions. Frequency-dependent skill removes the per-pixel average across the 33 points from each map collection first. The pooled map score uses training scales by frequency. These are map scores and convey no absolute field calibration.
+
+## Split sensitivity experiments
+
+### One new split of 8,808 designs
+
+We shuffled the original split assignments among D₄ groups within strata defined by group size, active strip count, field-record availability, native frequency grid and the parity used to subdivide validation groups. We used NumPy’s default random generator with seed 20261227. Each split had 6,163 training designs, 678 validation designs for selection, 659 for confirmation and 1,308 for testing. The new test set contained 925 former training designs, 177 former validation designs and 206 original test designs.
+
+We used 12 standalone low-frequency branches and 35 high-frequency branches without spatial inputs. This kept the field-supervised encoders and their dependent models out of both runs. For the original split we reused branch checkpoints and recomputed the blend and predictions. For the new split we refitted all 47 branches. Both runs used training seed 73 and the same validation and grouped five-fold blending procedures. All test designs contributed both channels at all 33 frequencies. We computed full-band R² over all 33 points and used each band’s own complex mean for its band-specific R².
+
+Full-band joint complex R² changed from 0.8188 to 0.8184. This comparison includes a change in test composition. On the 206 designs tested in both runs, R² changed from 0.8391 to 0.8420. The paired change was +0.00296 (95% CI −0.00146 to +0.00778).
+
+### Two-fold check with fixed upstream models
+
+We held the validation set, upstream models and high-frequency predictions fixed. We divided the original test set into two folds of 654 designs each, keeping D₄ groups intact. In each run, one fold replaced 654 low-frequency training designs, keeping the training count at 6,163. We refitted the 12 low-frequency candidates, selected the blend on validation data and predicted the other fold. Pooling the two held-out folds gave full-band R² of 0.8193 versus 0.8214 for the released model. The paired change was −0.00213 (95% CI −0.00433 to +0.00002).
+
+Both paired intervals use 10,000 bootstrap draws of the shared evaluation groups with seed 3471. We recomputed the complex mean in each draw and calculated differences before rounding. The intervals describe sampling variation for the fitted predictors. Estimating variability across random splits of the entire training pipeline would require additional independent fits.
+
+The v1.0.0 download contains the original evaluation. These supplementary experiments are documented here as summary results.
