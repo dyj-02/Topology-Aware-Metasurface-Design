@@ -1,0 +1,23 @@
+{
+  "projects/cnn_fusion_33grid_only_20261209/canonical_development.npz": "77d82233312a890a55fb351936e3e7edae91cad8589bb9298f4fb4c6047c72ce",
+  "outputs/spectral_v10/lock.json": "44d6bbe4db89a1fecbdfd5a5bc129b10086e6171e22c0568dbac69cf5c581054",
+  "outputs/spectral_v10/validation.npz": "15e59a0f9d43c2542a7b4ee535d614dd1687786541efb53d53f625b59b934f05",
+  "outputs/performance_v8/validation.npz": "042f24ba26b0141813a2edd67d27e57f4d65f3e8d82e2cf0fb5a3d3669808e84",
+  "outputs/performance_v8/lock.json": "a592649eeb282dc5cf7257f12faccd1fa4aac640c8ed4b639167ef0ac4709380",
+  "outputs/performance_v8/operators.py": "a2118e5c589e168e4c0a049bfb5cf19df99847df0801af939612998f8aadf2a2",
+  "outputs/performance_v8/shape.py": "9f5e351702e5b479e9ff54bd3dd4e12aa9a53ab68b312d25a03af0e8543f1110",
+  "outputs/performance_v8/mix8.py": "43a3c157c73282c41f7a5c43a4ce531d4c878c305a91a36a7079f56fa0fbbd09",
+  "outputs/performance_v8/stack8.py": "2234543c43cf7eb9df0ac123349e77aecdd02987d4bc90b38029b96c5626a207",
+  "outputs/spectral_v10/scales.py": "0e8a6b0c8d1a478c15684d8bcaad192f1d0d7e1c72e454391034da6799208056",
+  "outputs/fullband_v11/learn11.py": "8875f6aeec15325590ce2b3aec1846f5be03100e2335a8e9366863e876ba4d6e",
+  "outputs/fullband_v11/geometry11.py": "8677a70c6552a4bbc21393f5f68d0e5a92ef3b4fcc27547db0b0a38552a99a52",
+  "outputs/fullband_v11/select11.py": "b9b8b2fb5b45fc3b35ec53e266f24dbfd438223124730cf37e251d6021781bfa",
+  "outputs/fullband_v11/predict11.py": "4024f33cafa2fcec3cf33ba20ac5bf3c2c64191d907eb565dfe1300370c54fd8",
+  "outputs/fullband_v11/rerun11.py": "48bb3558670d515a1f10b7bc56a41094930fa4c2c4337d0f393d3e38a0c329c7",
+  "outputs/fullband_v11/fine.json": "25a79f6f760c1936989e44fa127b96f41bd18f034a7d59d2c3d1d1a3df3a9a52",
+  "outputs/fullband_v11/fine.npy": "b2f6bca88c47c0b87d892955cb8cd9d95e741459afdae43bbee7b85089db8312",
+  "outputs/fullband_v11/coarse.json": "22f344738bb6a9e0484c70296b68760acd14e7aa07876b5fb1f15edfcd2c4958",
+  "outputs/fullband_v11/coarse.npy": "8e50d5601eb8571165e859c40a7cc40d44f3cc48e31eb8d2495213b49247df2b",
+  "outputs/fullband_v11/main.json": "678203b818cab7918758a767b1ba2123dc7f0c28772dafd6988dd56c9acbc025",
+  "outputs/fullband_v11/main.npy": "d1a0e1c1d6c3d581f3a33585ca5184953f7f9ec6d08b8b60023821ea626f6828"
+}
